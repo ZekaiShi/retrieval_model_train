@@ -1,0 +1,27 @@
+data:
+  pollutant: y
+  product_modis: data/demo_nonlinear.csv
+  product_landsat: data/demo_nonlinear.csv
+
+model:
+  type: CNN
+  output_dim: 1
+  cnn:
+    hidden_dim: 64
+    num_layers: 4
+    kernel_size: 3
+    dilation_base: 2
+
+training:
+  epochs: 80
+  batch_size: 32
+  kfold: 5
+  random_state: 42
+  loss: l1
+
+optimizer:
+  type: adam
+  learning_rate: 0.001
+
+experiment:
+  save_root: outputs
