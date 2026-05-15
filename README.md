@@ -25,10 +25,8 @@
 4) 选择一个本地保存位置
 5) 克隆完成后点“打开”
 
-> 截图建议：
-> `docs/images/clone_repo.png`
-> 在 README 中这样引用：
-> `![克隆仓库](docs/images/clone_repo.png)`
+![克隆仓库](./image/git-clone.png)
+
 
 ## B. Windows 版本（零基础教学）
 
