@@ -1,10 +1,4 @@
----
-marp: true
-theme: default
-paginate: true
-size: 16:9
-html: true
----
+
 # 项目介绍
 本项目用于课堂演示：
 - 输入 8 维特征，输出 1 维污染物浓度。
